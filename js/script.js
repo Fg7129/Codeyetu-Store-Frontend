@@ -28,10 +28,19 @@ function displayProducts(items) {
       <h3>${item.title}</h3>
       <p>${item.category}</p>
       <p class="price">$${item.price.toFixed(2)}</p>
-      <button>Add to your cart.</button>
+      <button id="addToCart">View product</button>
     `;
 
     productList.appendChild(productDiv);
+    
+    document.addEventListener("DOMContentLoaded", () => {
+
+      document.getElementById("addToCart").addEventListener("click", function() {
+        // window.href.location = "/itemProduct.html"
+        console.log("Button clicked")
+      });
+});
+
   });
 }
 
