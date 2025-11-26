@@ -29,19 +29,19 @@ function displayProducts(items) {
       <p>${item.category}</p>
       <p class="price">$${item.price.toFixed(2)}</p>
       <button id="addToCart">View product</button>
-    `;
-
-    productList.appendChild(productDiv);
-    
-    document.addEventListener("DOMContentLoaded", () => {
-
-      document.getElementById("addToCart").addEventListener("click", function() {
-        // window.href.location = "/itemProduct.html";
-        window.onload( console.log("Button clicked"));
+      `;
+      
+      
+      document.addEventListener("DOMContentLoaded", () => {
+        
+        document.getElementById("addToCart").addEventListener("click", function() {
+          // window.href.location = "/itemProduct.html";
+          window.onload( console.log("Button clicked"));
+        });
       });
-});
-
-  });
-}
-
-fetchProducts();
+      
+      productList.appendChild(productDiv);
+    });
+    }
+    
+    fetchProducts();
