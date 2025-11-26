@@ -36,8 +36,8 @@ function displayProducts(items) {
     document.addEventListener("DOMContentLoaded", () => {
 
       document.getElementById("addToCart").addEventListener("click", function() {
-        // window.href.location = "/itemProduct.html"
-        console.log("Button clicked")
+        // window.href.location = "/itemProduct.html";
+        window.onload( console.log("Button clicked"));
       });
 });
 
