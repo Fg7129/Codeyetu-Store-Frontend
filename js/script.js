@@ -31,17 +31,24 @@ function displayProducts(items) {
       <button id="addToCart">View product</button>
       `;
       
+      productList.appendChild(productDiv);
       
-      document.addEventListener("DOMContentLoaded", () => {
-        
-        document.getElementById("addToCart").addEventListener("click", function() {
-          // window.href.location = "/itemProduct.html";
-          window.onload( console.log("Button clicked"));
-        });
+      const button=document.getElementById("addTocart");
+      
+      button.addEventListener("click", function () {
+        console.log("Button was pressed!");
       });
       
-      productList.appendChild(productDiv);
     });
     }
     
     fetchProducts();
+
+
+    // document.addEventListener("DOMContentLoaded", () => {
+        
+    //     document.getElementById("addToCart").addEventListener("click", function() {
+    //       //window.href.location = "/itemProduct.html";
+    //       console.log("Selected an item.");
+    //     });
+    //   });
