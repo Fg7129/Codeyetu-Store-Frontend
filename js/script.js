@@ -33,12 +33,8 @@ function displayProducts(items) {
       
       productList.appendChild(productDiv);
       
-      const button=document.getElementById("addTocart");
       
-      button.addEventListener("click", function () {
-        console.log("Button was pressed!");
-      });
-      
+       console.log("Selected an item.");
     });
     }
     
