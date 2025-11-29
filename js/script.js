@@ -33,9 +33,9 @@ function displayProducts(items) {
       
       productList.appendChild(productDiv);
       
+      console.log("Selected an item.");
       
-       console.log("Selected an item.");
-    });
+      });
     }
     
     fetchProducts();
